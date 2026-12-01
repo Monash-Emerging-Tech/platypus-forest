@@ -45,7 +45,7 @@ public class SceneSwitcherBackward : MonoBehaviour
         if (promptUI != null)
         {
             promptUI.SetActive(true);
-            PromptPlacer.PlaceInFrontOfPlayer(promptUI, promptDistance, promptHeightOffset);
+
         }
     }
 

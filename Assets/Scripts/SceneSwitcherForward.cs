@@ -45,7 +45,6 @@ public class SceneSwitcherForward : MonoBehaviour
         if (promptUI != null)
         {
             promptUI.SetActive(true);
-            PromptPlacer.PlaceInFrontOfPlayer(promptUI, promptDistance, promptHeightOffset);
             Debug.Log("[Forward] prompt=" + (promptUI != null ? promptUI.name : "NULL") +
           " | activeInHierarchy=" + (promptUI != null && promptUI.activeInHierarchy) +
           " | prompt pos=" + (promptUI != null ? promptUI.transform.position.ToString() : "-") +
